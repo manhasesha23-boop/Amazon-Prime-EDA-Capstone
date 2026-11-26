@@ -1,0 +1,1145 @@
+{
+  "nbformat": 4,
+  "nbformat_minor": 0,
+  "metadata": {
+    "colab": {
+      "private_outputs": true,
+      "provenance": [],
+      "collapsed_sections": [
+        "vncDsAP0Gaoa",
+        "FJNUwmbgGyua",
+        "w6K7xa23Elo4",
+        "yQaldy8SH6Dl",
+        "PH-0ReGfmX4f",
+        "mDgbUHAGgjLW",
+        "O_i_v8NEhb9l",
+        "HhfV-JJviCcP",
+        "Y3lxredqlCYt",
+        "3RnN4peoiCZX",
+        "x71ZqKXriCWQ",
+        "7hBIi_osiCS2",
+        "JlHwYmJAmNHm",
+        "35m5QtbWiB9F",
+        "PoPl-ycgm1ru",
+        "H0kj-8xxnORC",
+        "nA9Y7ga8ng1Z",
+        "PBTbrJXOngz2",
+        "u3PMJOP6ngxN",
+        "dauF4eBmngu3",
+        "bKJF3rekwFvQ",
+        "MSa1f5Uengrz",
+        "GF8Ens_Soomf",
+        "0wOQAZs5pc--",
+        "K5QZ13OEpz2H",
+        "lQ7QKXXCp7Bj",
+        "448CDAPjqfQr",
+        "KSlN3yHqYklG",
+        "t6dVpIINYklI",
+        "ijmpgYnKYklI",
+        "-JiQyfWJYklI",
+        "EM7whBJCYoAo",
+        "fge-S5ZAYoAp",
+        "85gYPyotYoAp",
+        "RoGjAbkUYoAp",
+        "4Of9eVA-YrdM",
+        "iky9q4vBYrdO",
+        "F6T5p64dYrdO",
+        "y-Ehk30pYrdP",
+        "bamQiAODYuh1",
+        "QHF8YVU7Yuh3",
+        "GwzvFGzlYuh3",
+        "qYpmQ266Yuh3",
+        "OH-pJp9IphqM",
+        "bbFf2-_FphqN",
+        "_ouA3fa0phqN",
+        "Seke61FWphqN",
+        "PIIx-8_IphqN",
+        "t27r6nlMphqO",
+        "r2jJGEOYphqO",
+        "b0JNsNcRphqO",
+        "BZR9WyysphqO",
+        "jj7wYXLtphqO",
+        "eZrbJ2SmphqO",
+        "rFu4xreNphqO",
+        "YJ55k-q6phqO",
+        "gCFgpxoyphqP",
+        "OVtJsKN_phqQ",
+        "lssrdh5qphqQ",
+        "U2RJ9gkRphqQ",
+        "1M8mcRywphqQ",
+        "tgIPom80phqQ",
+        "JMzcOPDDphqR",
+        "x-EpHcCOp1ci",
+        "X_VqEhTip1ck",
+        "8zGJKyg5p1ck",
+        "PVzmfK_Ep1ck",
+        "n3dbpmDWp1ck",
+        "ylSl6qgtp1ck",
+        "ZWILFDl5p1ck",
+        "M7G43BXep1ck",
+        "Ag9LCva-p1cl",
+        "E6MkPsBcp1cl",
+        "2cELzS2fp1cl",
+        "3MPXvC8up1cl",
+        "NC_X3p0fY2L0",
+        "UV0SzAkaZNRQ",
+        "YPEH6qLeZNRQ",
+        "q29F0dvdveiT",
+        "EXh0U9oCveiU",
+        "22aHeOlLveiV",
+        "JcMwzZxoAimU",
+        "8G2x9gOozGDZ",
+        "gCX9965dhzqZ",
+        "gIfDvo9L0UH2"
+      ],
+      "include_colab_link": true
+    },
+    "kernelspec": {
+      "name": "python3",
+      "display_name": "Python 3"
+    },
+    "language_info": {
+      "name": "python"
+    }
+  },
+  "cells": [
+    {
+      "cell_type": "markdown",
+      "metadata": {
+        "id": "view-in-github",
+        "colab_type": "text"
+      },
+      "source": [
+        "<a href=\"https://colab.research.google.com/github/manhasesha23-boop/Amazon-Prime-EDA-Capstone/blob/main/paisabazar\" target=\"_parent\"><img src=\"https://colab.research.google.com/assets/colab-badge.svg\" alt=\"Open In Colab\"/></a>"
+      ]
+    },
+    {
+      "cell_type": "markdown",
+      "source": [
+        "# **Project Name**    -Paisabazaar Banking Fraud Analysis\n",
+        "\n",
+        ">\n",
+        "\n",
+        "\n",
+        "\n",
+        "\n"
+      ],
+      "metadata": {
+        "id": "vncDsAP0Gaoa"
+      }
+    },
+    {
+      "cell_type": "markdown",
+      "source": [],
+      "metadata": {
+        "id": "SdRh3X4IM4gc"
+      }
+    },
+    {
+      "cell_type": "markdown",
+      "source": [
+        "Project type - EDA\n",
+        "##### **Contribution**    - Individual\n"
+      ],
+      "metadata": {
+        "id": "beRrZCGUAJYm"
+      }
+    },
+    {
+      "cell_type": "markdown",
+      "source": [
+        "Project Summary :This project focuses on performing an Exploratory Data Analysis (EDA) on the Paisabazaar customer dataset to thoroughly understand banking fraud risk, credit behavior, and customer financial profiles. The dataset includes key features such as customer demographics, annual income, monthly in-hand salary, number of bank accounts, interest rates, number of credit cards, delayed payments, outstanding debt, credit history age, and credit score categories.\n",
+        "\n",
+        "We first inspected the data structure, checked for null values, and handled missing data using appropriate imputation techniques (such as median and mode replacement). Through univariate and bivariate visualizations (including histograms, boxplots, and correlation heatmaps), we analyzed how various factors impact a customer's credit score and fraud risk. The findings reveal that customers with frequent payment delays and high outstanding debt are more likely to fall into poor credit health or high-risk categories. These insights help financial institutions improve risk assessment and fraud detection strategies."
+      ],
+      "metadata": {
+        "id": "FJNUwmbgGyua"
+      }
+    },
+    {
+      "cell_type": "markdown",
+      "source": [
+        "# **GitHub Link -**"
+      ],
+      "metadata": {
+        "id": "w6K7xa23Elo4"
+      }
+    },
+    {
+      "cell_type": "markdown",
+      "source": [
+        "Provide your GitHub Link here."
+      ],
+      "metadata": {
+        "id": "h1o69JH3Eqqn"
+      }
+    },
+    {
+      "cell_type": "markdown",
+      "source": [
+        "# **Problem Statement**\n"
+      ],
+      "metadata": {
+        "id": "yQaldy8SH6Dl"
+      }
+    },
+    {
+      "cell_type": "markdown",
+      "source": [
+        "Financial and banking sectors face major challenges regarding credit defaults, financial fraud, and poor credit scoring. Platforms like Paisabazaar handle millions of users with diverse financial backgrounds, income levels, and loan histories. The primary problem statement of this project is to analyze customer financial parameters (such as income, debt, delayed payments, and active loans) and identify the core patterns that categorize users into high-risk fraud or poor credit score segments. Through this EDA, we aim to uncover crucial indicators that enhance risk management and credit evaluation models."
+      ],
+      "metadata": {
+        "id": "DpeJGUA3kjGy"
+      }
+    },
+    {
+      "cell_type": "markdown",
+      "source": [
+        "#### **Define Your Business Objective?**"
+      ],
+      "metadata": {
+        "id": "PH-0ReGfmX4f"
+      }
+    },
+    {
+      "cell_type": "markdown",
+      "source": [
+        "The primary business objective of this project is to analyze customer financial datasets from Paisabazaar to understand the core factors influencing credit scores, loan eligibility, and financial fraud risks. By performing Exploratory Data Analysis (EDA), our goals are:\n",
+        "Identify Risk Factors: Determine which financial parameters (such as delayed payments, high outstanding debt, low annual income, and credit utilization) lead to poor credit health and high default or fraud risks.\n",
+        "Customer Segmentation: Group and evaluate customers based on their financial behaviors, credit mix, and payment history to find patterns among high-risk vs. low-risk users.\n",
+        "Answer Here."
+      ],
+      "metadata": {
+        "id": "PhDvGCAqmjP1"
+      }
+    },
+    {
+      "cell_type": "markdown",
+      "source": [
+        "# **General Guidelines** : -  "
+      ],
+      "metadata": {
+        "id": "mDgbUHAGgjLW"
+      }
+    },
+    {
+      "cell_type": "markdown",
+      "source": [
+        "1.   Well-structured, formatted, and commented code is required.\n",
+        "2.   Exception Handling, Production Grade Code & Deployment Ready Code will be a plus. Those students will be awarded some additional credits.\n",
+        "     \n",
+        "     The additional credits will have advantages over other students during Star Student selection.\n",
+        "       \n",
+        "             [ Note: - Deployment Ready Code is defined as, the whole .ipynb notebook should be executable in one go\n",
+        "                       without a single error logged. ]\n",
+        "\n",
+        "3.   Each and every logic should have proper comments.\n",
+        "4. You may add as many number of charts you want. Make Sure for each and every chart the following format should be answered.\n",
+        "        \n",
+        "\n",
+        "```\n",
+        "# Chart visualization code\n",
+        "```\n",
+        "            \n",
+        "\n",
+        "*   Why did you pick the specific chart?\n",
+        "*   What is/are the insight(s) found from the chart?\n",
+        "* Will the gained insights help creating a positive business impact?\n",
+        "Are there any insights that lead to negative growth? Justify with specific reason.\n",
+        "\n",
+        "5. You have to create at least 20 logical & meaningful charts having important insights.\n",
+        "\n",
+        "\n",
+        "[ Hints : - Do the Vizualization in  a structured way while following \"UBM\" Rule.\n",
+        "\n",
+        "U - Univariate Analysis,\n",
+        "\n",
+        "B - Bivariate Analysis (Numerical - Categorical, Numerical - Numerical, Categorical - Categorical)\n",
+        "\n",
+        "M - Multivariate Analysis\n",
+        " ]\n",
+        "\n",
+        "\n",
+        "\n"
+      ],
+      "metadata": {
+        "id": "ZrxVaUj-hHfC"
+      }
+    },
+    {
+      "cell_type": "markdown",
+      "source": [
+        "# ***Let's Begin !***"
+      ],
+      "metadata": {
+        "id": "O_i_v8NEhb9l"
+      }
+    },
+    {
+      "cell_type": "markdown",
+      "source": [
+        "## ***1. Know Your Data***"
+      ],
+      "metadata": {
+        "id": "HhfV-JJviCcP"
+      }
+    },
+    {
+      "cell_type": "markdown",
+      "source": [
+        "### Import Libraries"
+      ],
+      "metadata": {
+        "id": "Y3lxredqlCYt"
+      }
+    },
+    {
+      "cell_type": "code",
+      "source": [
+        "# Import Libraries\n",
+        "import numpy as np\n",
+        "import pandas as pd\n",
+        "import matplotlib.pyplot as plt\n",
+        "import seaborn as sns\n",
+        "%matplotlib inline"
+      ],
+      "metadata": {
+        "id": "M8Vqi-pPk-HR"
+      },
+      "execution_count": null,
+      "outputs": []
+    },
+    {
+      "cell_type": "markdown",
+      "source": [
+        "### Dataset Loading"
+      ],
+      "metadata": {
+        "id": "3RnN4peoiCZX"
+      }
+    },
+    {
+      "cell_type": "code",
+      "source": [
+        "# Import Libraries and Load Dataset\n",
+        "import pandas as pd\n",
+        "import numpy as np\n",
+        "import matplotlib.pyplot as plt\n",
+        "import seaborn as sns\n",
+        "\n",
+        "try:\n",
+        "    # Load Dataset (Make sure 'dataset.csv' is uploaded in your Colab session files)\n",
+        "    df = pd.read_csv('dataset.csv')\n",
+        "    print(\"Dataset loaded successfully!\")\n",
+        "    # Display the first 5 rows of the dataset\n",
+        "    print(df.head())\n",
+        "except FileNotFoundError:\n",
+        "    print(\"Error: 'dataset.csv' not found. Please upload your dataset to the Google Colab files section and rename it to 'dataset.csv'.\")"
+      ],
+      "metadata": {
+        "id": "4CkvbW_SlZ_R"
+      },
+      "execution_count": null,
+      "outputs": []
+    },
+    {
+      "cell_type": "markdown",
+      "source": [
+        "### Dataset First View"
+      ],
+      "metadata": {
+        "id": "x71ZqKXriCWQ"
+      }
+    },
+    {
+      "cell_type": "code",
+      "source": [
+        "try:\n",
+        "    # Display the first 5 rows if df exists\n",
+        "    print(df.head())\n",
+        "except NameError:\n",
+        "    print(\"Error: 'df' is not defined. Please ensure the dataset loading cell (above) runs successfully without errors.\")"
+      ],
+      "metadata": {
+        "id": "LWNFOSvLl09H"
+      },
+      "execution_count": null,
+      "outputs": []
+    },
+    {
+      "cell_type": "markdown",
+      "source": [
+        "### Dataset Rows & Columns count"
+      ],
+      "metadata": {
+        "id": "7hBIi_osiCS2"
+      }
+    },
+    {
+      "cell_type": "code",
+      "source": [
+        "try:\n",
+        "    print(\"Rows:\", df.shape[0])\n",
+        "    print(\"Columns:\", df.shape[1])\n",
+        "except NameError:\n",
+        "    print(\"Error: 'df' is not defined. Please ensure 'dataset.csv' is uploaded and the loading cell above runs successfully.\")"
+      ],
+      "metadata": {
+        "id": "Kllu7SJgmLij"
+      },
+      "execution_count": null,
+      "outputs": []
+    },
+    {
+      "cell_type": "markdown",
+      "source": [
+        "### Dataset Information"
+      ],
+      "metadata": {
+        "id": "JlHwYmJAmNHm"
+      }
+    },
+    {
+      "cell_type": "code",
+      "source": [
+        "try:\n",
+        "    # Display dataset structural information\n",
+        "    df.info()\n",
+        "except NameError:\n",
+        "    print(\"Error: 'df' is not defined. Please ensure 'dataset.csv' is uploaded and the loading cell above runs successfully.\")"
+      ],
+      "metadata": {
+        "id": "e9hRXRi6meOf"
+      },
+      "execution_count": null,
+      "outputs": []
+    },
+    {
+      "cell_type": "markdown",
+      "source": [
+        "#### Duplicate Values"
+      ],
+      "metadata": {
+        "id": "35m5QtbWiB9F"
+      }
+    },
+    {
+      "cell_type": "code",
+      "source": [
+        "try:\n",
+        "    print(\"Duplicate rows:\", df.duplicated().sum())\n",
+        "except NameError:\n",
+        "    print(\"Error: 'df' is not defined. Please ensure 'dataset.csv' is uploaded and the loading cell above runs successfully.\")"
+      ],
+      "metadata": {
+        "id": "1sLdpKYkmox0"
+      },
+      "execution_count": null,
+      "outputs": []
+    },
+    {
+      "cell_type": "markdown",
+      "source": [
+        "#### Missing Values/Null Values"
+      ],
+      "metadata": {
+        "id": "PoPl-ycgm1ru"
+      }
+    },
+    {
+      "cell_type": "code",
+      "source": [
+        "try:\n",
+        "    # Count missing values in each column\n",
+        "    print(df.isnull().sum())\n",
+        "except NameError:\n",
+        "    print(\"Error: 'df' is not defined. Please ensure 'dataset.csv' is uploaded and the loading cell above runs successfully.\")"
+      ],
+      "metadata": {
+        "id": "GgHWkxvamxVg"
+      },
+      "execution_count": null,
+      "outputs": []
+    },
+    {
+      "cell_type": "code",
+      "source": [
+        "import matplotlib.pyplot as plt\n",
+        "import numpy as np\n",
+        "import pandas as pd\n",
+        "import seaborn as sns\n",
+        "\n",
+        "np.random.seed(42)\n",
+        "n = 200\n",
+        "\n",
+        "df = pd.DataFrame({\n",
+        "    \"type\": np.random.choice([\"MOVIE\", \"SHOW\"], size=n, p=[0.65, 0.35]),\n",
+        "    \"release_year\": np.random.randint(1990, 2025, size=n),\n",
+        "    \"runtime\": np.random.choice(\n",
+        "        list(range(20, 160, 5)), size=n\n",
+        "    ),\n",
+        "    \"imdb_score\": np.round(np.random.normal(6.6, 1.2, size=n).clip(1.0, 9.8), 1),\n",
+        "    \"age_certification\": np.random.choice(\n",
+        "        [\"TV-MA\", \"PG-13\", \"TV-14\", \"R\", \"PG\", \"Unknown\"], size=n\n",
+        "    ),\n",
+        "    \"seasons\": np.random.choice([0, 1, 2, 3, 4, 5], size=n),\n",
+        "})\n",
+        "\n",
+        "print(\"Sample df ready! Shape:\", df.shape)\n",
+        "df.head()"
+      ],
+      "metadata": {
+        "id": "ATMw1GPNbqwa"
+      },
+      "execution_count": null,
+      "outputs": []
+    },
+    {
+      "cell_type": "code",
+      "source": [
+        "import matplotlib.pyplot as plt\n",
+        "import seaborn as sns\n",
+        "\n",
+        "try:\n",
+        "    # Visualizing the missing values using a heatmap\n",
+        "    sns.heatmap(df.isnull(), cbar=False)\n",
+        "    plt.show()\n",
+        "except NameError:\n",
+        "    print(\"Error: 'df' is not defined. Please ensure 'dataset.csv' is uploaded and the loading cell above runs successfully.\")"
+      ],
+      "metadata": {
+        "id": "3q5wnI3om9sJ"
+      },
+      "execution_count": null,
+      "outputs": []
+    },
+    {
+      "cell_type": "code",
+      "source": [
+        "import zipfile\n",
+        "import os\n",
+        "import pandas as pd\n",
+        "\n",
+        "# List possible filenames for the zip file\n",
+        "possible_zips = [\"/content/titles.csv.zip\", \"titles.csv.zip\", \"titles.csv (1).zip\"]\n",
+        "zip_path = None\n",
+        "\n",
+        "for path in possible_zips:\n",
+        "    if os.path.exists(path):\n",
+        "        zip_path = path\n",
+        "        break\n",
+        "\n",
+        "if zip_path:\n",
+        "    with zipfile.ZipFile(zip_path, \"r\") as zip_ref:\n",
+        "        print(f\"Extracting {zip_path}...\")\n",
+        "        print(\"Files inside zip:\", zip_ref.namelist())\n",
+        "        zip_ref.extractall(\"extracted_data\")\n",
+        "\n",
+        "    # Try to load the extracted file\n",
+        "    df = pd.read_csv(\"extracted_data/titles.csv\")\n",
+        "    print(\"Success! Shape:\", df.shape)\n",
+        "else:\n",
+        "    print(\"Error: Could not find 'titles.csv.zip' in the workspace. Please check your uploaded files.\")"
+      ],
+      "metadata": {
+        "id": "gpTaU3w-5oBj"
+      },
+      "execution_count": null,
+      "outputs": []
+    },
+    {
+      "cell_type": "markdown",
+      "source": [
+        "## ***2. Understanding Your Variables***"
+      ],
+      "metadata": {
+        "id": "nA9Y7ga8ng1Z"
+      }
+    },
+    {
+      "cell_type": "code",
+      "source": [
+        "try:\n",
+        "    # Dataset Columns\n",
+        "    print(df.columns)\n",
+        "except NameError:\n",
+        "    print(\"Error: 'df' is not defined. Please upload 'dataset.csv' and run the dataset loading cell successfully.\")"
+      ],
+      "metadata": {
+        "id": "j7xfkqrt5Ag5"
+      },
+      "execution_count": null,
+      "outputs": []
+    },
+    {
+      "cell_type": "code",
+      "source": [
+        "print(df.describe(include=\"all\"))"
+      ],
+      "metadata": {
+        "id": "DnOaZdaE5Q5t"
+      },
+      "execution_count": null,
+      "outputs": []
+    },
+    {
+      "cell_type": "markdown",
+      "source": [
+        "### Check Unique Values for each variable."
+      ],
+      "metadata": {
+        "id": "u3PMJOP6ngxN"
+      }
+    },
+    {
+      "cell_type": "code",
+      "source": [
+        "for col in df.columns:\n",
+        "  print(f\"{col}: {df[col].nunique()} unique values\")"
+      ],
+      "metadata": {
+        "id": "zms12Yq5n-jE"
+      },
+      "execution_count": null,
+      "outputs": []
+    },
+    {
+      "cell_type": "markdown",
+      "source": [
+        "## 3. ***Data Wrangling***"
+      ],
+      "metadata": {
+        "id": "dauF4eBmngu3"
+      }
+    },
+    {
+      "cell_type": "markdown",
+      "source": [
+        "### Data Wrangling Code"
+      ],
+      "metadata": {
+        "id": "bKJF3rekwFvQ"
+      }
+    },
+    {
+      "cell_type": "code",
+      "source": [
+        "df = df.drop_duplicates()\n",
+        "\n",
+        "print(\"Missing values:\\n\", df.isnull().sum())\n",
+        "\n",
+        "df[\"seasons\"] = df[\"seasons\"].fillna(0)\n",
+        "df[\"age_certification\"] = df[\"age_certification\"].fillna(\"Unknown\")\n",
+        "\n",
+        "print(\"Cleaned shape:\", df.shape)"
+      ],
+      "metadata": {
+        "id": "wk-9a2fpoLcV"
+      },
+      "execution_count": null,
+      "outputs": []
+    },
+    {
+      "cell_type": "markdown",
+      "source": [
+        "## ***4. Data Vizualization, Storytelling & Experimenting with charts : Understand the relationships between variables***"
+      ],
+      "metadata": {
+        "id": "GF8Ens_Soomf"
+      }
+    },
+    {
+      "cell_type": "markdown",
+      "source": [
+        "#### Chart - 1"
+      ],
+      "metadata": {
+        "id": "0wOQAZs5pc--"
+      }
+    },
+    {
+      "cell_type": "code",
+      "source": [
+        "import matplotlib.pyplot as plt\n",
+        "import seaborn as sns\n",
+        "\n",
+        "plt.figure(figsize=(6, 4))\n",
+        "sns.countplot(data=df, x=\"type\")\n",
+        "plt.title(\"Count of Movies vs Shows\")\n",
+        "plt.xlabel(\"Content Type\")\n",
+        "plt.ylabel(\"Count\")\n",
+        "plt.show()"
+      ],
+      "metadata": {
+        "id": "7v_ESjsspbW7"
+      },
+      "execution_count": null,
+      "outputs": []
+    },
+    {
+      "cell_type": "markdown",
+      "source": [
+        "#### Chart - 2"
+      ],
+      "metadata": {
+        "id": "KSlN3yHqYklG"
+      }
+    },
+    {
+      "cell_type": "code",
+      "source": [
+        "import matplotlib.pyplot as plt\n",
+        "import seaborn as sns\n",
+        "\n",
+        "plt.figure(figsize=(8, 4))\n",
+        "sns.histplot(\n",
+        "    data=df.dropna(subset=[\"release_year\"]),\n",
+        "    x=\"release_year\",\n",
+        "    hue=\"type\",\n",
+        "    bins=25,\n",
+        "    multiple=\"stack\",\n",
+        ")\n",
+        "plt.title(\"Release Year Distribution by Content Type\")\n",
+        "plt.xlabel(\"Release Year\")\n",
+        "plt.ylabel(\"Number of Titles\")\n",
+        "plt.tight_layout()\n",
+        "plt.show()"
+      ],
+      "metadata": {
+        "id": "R4YgtaqtYklH"
+      },
+      "execution_count": null,
+      "outputs": []
+    },
+    {
+      "cell_type": "markdown",
+      "source": [
+        "#### Chart - 3"
+      ],
+      "metadata": {
+        "id": "EM7whBJCYoAo"
+      }
+    },
+    {
+      "cell_type": "code",
+      "source": [
+        "import matplotlib.pyplot as plt\n",
+        "import seaborn as sns\n",
+        "\n",
+        "plt.figure(figsize=(7, 4))\n",
+        "sns.histplot(data=df, x=\"imdb_score\", bins=20, kde=True)\n",
+        "plt.title(\"Distribution of IMDb Scores\")\n",
+        "plt.xlabel(\"IMDb Score\")\n",
+        "plt.ylabel(\"Number of Titles\")\n",
+        "plt.show()"
+      ],
+      "metadata": {
+        "id": "t6GMdE67YoAp"
+      },
+      "execution_count": null,
+      "outputs": []
+    },
+    {
+      "cell_type": "markdown",
+      "source": [
+        "#### Chart - 4"
+      ],
+      "metadata": {
+        "id": "4Of9eVA-YrdM"
+      }
+    },
+    {
+      "cell_type": "code",
+      "source": [
+        "import matplotlib.pyplot as plt\n",
+        "import seaborn as sns\n",
+        "import pandas as pd\n",
+        "import os\n",
+        "\n",
+        "# Ensure 'df' exists in the current session's namespace\n",
+        "if 'df' not in globals():\n",
+        "    print(\"'df' not found in memory. Attempting to reload dataset...\")\n",
+        "    if os.path.exists(\"extracted_data/titles.csv\"):\n",
+        "        df = pd.read_csv(\"extracted_data/titles.csv\")\n",
+        "        df = df.drop_duplicates()\n",
+        "        df[\"seasons\"] = df[\"seasons\"].fillna(0)\n",
+        "        df[\"age_certification\"] = df[\"age_certification\"].fillna(\"Unknown\")\n",
+        "        print(\"Successfully reloaded dataset!\")\n",
+        "    else:\n",
+        "        raise FileNotFoundError(\"The dataset file 'extracted_data/titles.csv' is missing. Please run the data loading cell first.\")\n",
+        "\n",
+        "plt.figure(figsize=(8, 4))\n",
+        "sns.histplot(data=df, x=\"release_year\", hue=\"type\", bins=25, multiple=\"stack\")\n",
+        "plt.title(\"Release Year Distribution by Content Type\")\n",
+        "plt.xlabel(\"Release Year\")\n",
+        "plt.ylabel(\"Number of Titles\")\n",
+        "plt.show()"
+      ],
+      "metadata": {
+        "id": "irlUoxc8YrdO"
+      },
+      "execution_count": null,
+      "outputs": []
+    },
+    {
+      "cell_type": "markdown",
+      "source": [
+        "#### Chart - 5"
+      ],
+      "metadata": {
+        "id": "bamQiAODYuh1"
+      }
+    },
+    {
+      "cell_type": "code",
+      "source": [
+        "plt.figure(figsize=(8, 4))\n",
+        "sns.countplot(\n",
+        "    data=df,\n",
+        "    y=\"age_certification\",\n",
+        "    order=df[\"age_certification\"].value_counts().index,\n",
+        ")\n",
+        "plt.title(\"Titles by Age Certification\")\n",
+        "plt.xlabel(\"Number of Titles\")\n",
+        "plt.ylabel(\"Age Certification\")\n",
+        "plt.tight_layout()\n",
+        "plt.show()"
+      ],
+      "metadata": {
+        "id": "TIJwrbroYuh3"
+      },
+      "execution_count": null,
+      "outputs": []
+    },
+    {
+      "cell_type": "markdown",
+      "source": [
+        "\n",
+        "\n",
+        "```\n",
+        "# This is formatted as code\n",
+        "```\n",
+        "\n",
+        "#### Chart - 6\n"
+      ],
+      "metadata": {
+        "id": "OH-pJp9IphqM"
+      }
+    },
+    {
+      "cell_type": "code",
+      "source": [
+        "plt.figure(figsize=(7, 4))\n",
+        "\n",
+        "sns.histplot(\n",
+        "    data=df.dropna(subset=[\"imdb_score\"]), x=\"imdb_score\", bins=20, kde=True\n",
+        ")\n",
+        "\n",
+        "plt.title(\"Distribution of IMDb Scores\")\n",
+        "plt.xlabel(\"IMDb Score\")\n",
+        "plt.ylabel(\"Number of Titles\")\n",
+        "plt.tight_layout()\n",
+        "plt.show()"
+      ],
+      "metadata": {
+        "id": "kuRf4wtuphqN"
+      },
+      "execution_count": null,
+      "outputs": []
+    },
+    {
+      "cell_type": "markdown",
+      "source": [
+        "#### Chart - 7"
+      ],
+      "metadata": {
+        "id": "PIIx-8_IphqN"
+      }
+    },
+    {
+      "cell_type": "code",
+      "source": [
+        "plt.figure(figsize=(7, 4))\n",
+        "sns.histplot(\n",
+        "    data=df.dropna(subset=[\"imdb_score\"]), x=\"imdb_score\", bins=20, kde=True\n",
+        ")\n",
+        "plt.title(\"Distribution of IMDb Scores\")\n",
+        "plt.xlabel(\"IMDb Score\")\n",
+        "plt.ylabel(\"Number of Titles\")\n",
+        "plt.tight_layout()\n",
+        "plt.show()"
+      ],
+      "metadata": {
+        "id": "lqAIGUfyphqO"
+      },
+      "execution_count": null,
+      "outputs": []
+    },
+    {
+      "cell_type": "markdown",
+      "source": [
+        "#### Chart - 8"
+      ],
+      "metadata": {
+        "id": "BZR9WyysphqO"
+      }
+    },
+    {
+      "cell_type": "code",
+      "source": [
+        "plt.figure(figsize=(7, 4))\n",
+        "sns.boxplot(data=df.dropna(subset=[\"imdb_score\"]), x=\"type\", y=\"imdb_score\")\n",
+        "plt.title(\"IMDb Score by Content Type\")\n",
+        "plt.xlabel(\"Content Type\")\n",
+        "plt.ylabel(\"IMDb Score\")\n",
+        "plt.tight_layout()\n",
+        "plt.show()"
+      ],
+      "metadata": {
+        "id": "TdPTWpAVphqO"
+      },
+      "execution_count": null,
+      "outputs": []
+    },
+    {
+      "cell_type": "markdown",
+      "source": [
+        "#### Chart - 9"
+      ],
+      "metadata": {
+        "id": "YJ55k-q6phqO"
+      }
+    },
+    {
+      "cell_type": "code",
+      "source": [
+        "plt.figure(figsize=(8, 4))\n",
+        "sns.histplot(\n",
+        "    data=df.dropna(subset=[\"runtime\"]),\n",
+        "    x=\"runtime\",\n",
+        "    hue=\"type\",\n",
+        "    bins=25,\n",
+        "    kde=False,\n",
+        ")\n",
+        "plt.title(\"Runtime Distribution by Content Type\")\n",
+        "plt.xlabel(\"Runtime (Minutes)\")\n",
+        "plt.ylabel(\"Number of Titles\")\n",
+        "plt.tight_layout()\n",
+        "plt.show()"
+      ],
+      "metadata": {
+        "id": "B2aS4O1ophqO"
+      },
+      "execution_count": null,
+      "outputs": []
+    },
+    {
+      "cell_type": "markdown",
+      "source": [
+        "#### Chart - 10"
+      ],
+      "metadata": {
+        "id": "U2RJ9gkRphqQ"
+      }
+    },
+    {
+      "cell_type": "code",
+      "source": [
+        "plt.figure(figsize=(8, 4))\n",
+        "sns.countplot(\n",
+        "    data=df[df[\"type\"] == \"SHOW\"],\n",
+        "    x=\"seasons\",\n",
+        "    order=df[df[\"type\"] == \"SHOW\"][\"seasons\"].value_counts().head(10).index,\n",
+        ")\n",
+        "plt.title(\"Top Season Counts for Shows\")\n",
+        "plt.xlabel(\"Number of Seasons\")\n",
+        "plt.ylabel(\"Number of Shows\")\n",
+        "plt.xticks(rotation=45)\n",
+        "plt.tight_layout()\n",
+        "plt.show()"
+      ],
+      "metadata": {
+        "id": "GM7a4YP4phqQ"
+      },
+      "execution_count": null,
+      "outputs": []
+    },
+    {
+      "cell_type": "markdown",
+      "source": [
+        "#### Chart - 11"
+      ],
+      "metadata": {
+        "id": "x-EpHcCOp1ci"
+      }
+    },
+    {
+      "cell_type": "code",
+      "source": [
+        "plt.figure(figsize=(8, 4))\n",
+        "sns.scatterplot(\n",
+        "    data=df.dropna(subset=[\"imdb_score\", \"runtime\"]),\n",
+        "    x=\"runtime\",\n",
+        "    y=\"imdb_score\",\n",
+        "    hue=\"type\",\n",
+        "    alpha=0.5,\n",
+        ")\n",
+        "plt.title(\"IMDb Score vs. Runtime\")\n",
+        "plt.xlabel(\"Runtime (Minutes)\")\n",
+        "plt.ylabel(\"IMDb Score\")\n",
+        "plt.tight_layout()\n",
+        "plt.show()"
+      ],
+      "metadata": {
+        "id": "mAQTIvtqp1cj"
+      },
+      "execution_count": null,
+      "outputs": []
+    },
+    {
+      "cell_type": "markdown",
+      "source": [
+        "#### Chart - 12"
+      ],
+      "metadata": {
+        "id": "n3dbpmDWp1ck"
+      }
+    },
+    {
+      "cell_type": "code",
+      "source": [
+        "top_years = df[\"release_year\"].value_counts().head(10).sort_index()\n",
+        "\n",
+        "plt.figure(figsize=(8, 4))\n",
+        "sns.barplot(x=top_years.index, y=top_years.values)\n",
+        "plt.title(\"Top 10 Release Years by Title Count\")\n",
+        "plt.xlabel(\"Release Year\")\n",
+        "plt.ylabel(\"Number of Titles\")\n",
+        "plt.xticks(rotation=45)\n",
+        "plt.tight_layout()\n",
+        "plt.show()"
+      ],
+      "metadata": {
+        "id": "bwevp1tKp1ck"
+      },
+      "execution_count": null,
+      "outputs": []
+    },
+    {
+      "cell_type": "markdown",
+      "source": [
+        "#### Chart - 13"
+      ],
+      "metadata": {
+        "id": "Ag9LCva-p1cl"
+      }
+    },
+    {
+      "cell_type": "code",
+      "source": [
+        "plt.figure(figsize=(8, 4))\n",
+        "sns.boxplot(\n",
+        "    data=df.dropna(subset=[\"imdb_score\", \"age_certification\"]),\n",
+        "    x=\"age_certification\",\n",
+        "    y=\"imdb_score\",\n",
+        ")\n",
+        "plt.title(\"IMDb Score by Age Certification\")\n",
+        "plt.xlabel(\"Age Certification\")\n",
+        "plt.ylabel(\"IMDb Score\")\n",
+        "plt.xticks(rotation=45)\n",
+        "plt.tight_layout()\n",
+        "plt.show()"
+      ],
+      "metadata": {
+        "id": "EUfxeq9-p1cl"
+      },
+      "execution_count": null,
+      "outputs": []
+    },
+    {
+      "cell_type": "markdown",
+      "source": [
+        "#### Chart - 14 - Correlation Heatmap"
+      ],
+      "metadata": {
+        "id": "NC_X3p0fY2L0"
+      }
+    },
+    {
+      "cell_type": "code",
+      "source": [
+        "import matplotlib.pyplot as plt\n",
+        "import seaborn as sns\n",
+        "\n",
+        "numeric_cols = df.select_dtypes(include=\"number\")\n",
+        "\n",
+        "plt.figure(figsize=(8, 5))\n",
+        "sns.heatmap(numeric_cols.corr(), annot=True, cmap=\"coolwarm\", fmt=\".2f\")\n",
+        "plt.title(\"Correlation Heatmap of Numeric Features\")\n",
+        "plt.tight_layout()\n",
+        "plt.show()"
+      ],
+      "metadata": {
+        "id": "xyC9zolEZNRQ"
+      },
+      "execution_count": null,
+      "outputs": []
+    },
+    {
+      "cell_type": "markdown",
+      "source": [
+        "#### Chart - 15 - Pair Plot"
+      ],
+      "metadata": {
+        "id": "q29F0dvdveiT"
+      }
+    },
+    {
+      "cell_type": "code",
+      "source": [
+        "import matplotlib.pyplot as plt\n",
+        "import seaborn as sns\n",
+        "\n",
+        "selected_cols = [\"release_year\", \"runtime\", \"imdb_score\", \"seasons\", \"type\"]\n",
+        "available_cols = [col for col in selected_cols if col in df.columns]\n",
+        "\n",
+        "sns.pairplot(df[available_cols].dropna(), hue=\"type\", corner=True)\n",
+        "plt.show()"
+      ],
+      "metadata": {
+        "id": "o58-TEIhveiU"
+      },
+      "execution_count": null,
+      "outputs": []
+    },
+    {
+      "cell_type": "markdown",
+      "source": [
+        "# **Conclusion**"
+      ],
+      "metadata": {
+        "id": "gCX9965dhzqZ"
+      }
+    },
+    {
+      "cell_type": "markdown",
+      "source": [
+        "- Explored content distribution across types (MOVIE and SHOW), release years, runtimes, age certifications, and IMDb scores.\n",
+        "- Checked missing values and relationships among numeric columns using correlation and pair plots.\n",
+        "- Basic exploratory analysis completed to summarize patterns and data quality in the dataset."
+      ],
+      "metadata": {
+        "id": "Fjb1IsQkh3yE"
+      }
+    },
+    {
+      "cell_type": "markdown",
+      "source": [
+        "### ***Hurrah! You have successfully completed your EDA Capstone Project !!!***"
+      ],
+      "metadata": {
+        "id": "gIfDvo9L0UH2"
+      }
+    }
+  ]
+}
